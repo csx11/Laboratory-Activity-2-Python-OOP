@@ -1,0 +1,19 @@
+1. Explain the overall design of your program and justify why you chose this particular class structure and set of user-defined methods.
+
+- I chose a two-class design where GroceryItem represents individual items with their properties and behaviors, while GroceryList manages the collection of items, each class has one job, making the code easier to understand and maintain. The methods chosen (mark_purchased, get_total_price, add_item, remove_item, view_list) represent the core operations users need when managing a grocery list.
+
+2. Describe how user input is handled in your program and discuss the role of exception handling (try–except) in preventing incorrect or unexpected behavior.
+
+- The program uses a menu-like loop that collects user input for choices and item details. The try-except blocks catch ValueError when users enter invalid data types (like text instead of numbers) and generic exceptions for unexpected errors, preventing crashes and allowing users to retry.
+
+3. Identify one limitation of your current implementation and explain how it could be improved using additional OOP concepts or better error handling.
+
+Limitation
+
+- all data is lost when the program exits
+- inputs/outputs are console base 
+
+Improvement
+
+- improved by adding file handling
+- Add user interface
